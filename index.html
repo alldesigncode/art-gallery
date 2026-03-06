@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>art.gal — Follow the Art</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="layout">
+
+    <aside class="hero">
+
+      <header class="hero__header">
+        <a class="hero__logo" href="#">art.gal</a>
+
+        <button class="hero__menu" aria-label="Open navigation menu">
+          <span class="hero__menu-line"></span>
+          <span class="hero__menu-line hero__menu-line--short"></span>
+        </button>
+      </header>
+
+      <div class="hero__body">
+        <h1 class="hero__title">FOLLOW<br>THE ART</h1>
+        <p class="hero__quote">
+          No doubt the artist is the child of his time;
+          but woe to him if he is also its disciple,
+          or even its favorite.
+        </p>
+      </div>
+
+      <div class="hero__feature">
+        <figure class="hero__thumbnail" aria-hidden="true"></figure>
+        <div class="hero__caption">
+          <span class="hero__caption-place">PLACE</span>
+          <span class="hero__caption-text">THE MOST POPULAR GALLERIES</span>
+        </div>
+      </div>
+
+    </aside>
+
+    <nav class="panels" aria-label="Site sections">
+
+      <button class="panels__item panels__item--galleries" data-section="galleries">
+        <span class="panels__item-label">Galleries</span>
+        <span class="panels__item-arrow" aria-hidden="true">&#8599;</span>
+      </button>
+
+      <button class="panels__item panels__item--calendar" data-section="calendar">
+        <span class="panels__item-label">Calendar</span>
+        <span class="panels__item-arrow" aria-hidden="true">&#8599;</span>
+      </button>
+
+      <button class="panels__item panels__item--explore" data-section="explore">
+        <span class="panels__item-label">Explore</span>
+        <span class="panels__item-arrow" aria-hidden="true">&#8599;</span>
+      </button>
+
+      <button class="panels__item panels__item--contact" data-section="contact">
+        <span class="panels__item-label">Contact</span>
+        <span class="panels__item-arrow" aria-hidden="true">&#8599;</span>
+      </button>
+
+      <div class="panels__content" aria-live="polite">
+
+        <section class="content-section" id="section-galleries">
+          <h2 class="content-section__title">Most Popular<br>Galleries</h2>
+          <ul class="content-section__list">
+            <li>Saatchi Gallery &mdash; London</li>
+            <li>MoMA &mdash; New York</li>
+            <li>Louvre &mdash; Paris</li>
+            <li>Tate Modern &mdash; London</li>
+            <li>Guggenheim &mdash; Bilbao</li>
+          </ul>
+        </section>
+
+        <section class="content-section" id="section-calendar">
+          <h2 class="content-section__title">Upcoming<br>Events</h2>
+          <ul class="content-section__list">
+            <li>Contemporary Art Week &mdash; Apr 12</li>
+            <li>Photography Biennial &mdash; May 3</li>
+            <li>Sculpture Garden Opening &mdash; Jun 18</li>
+            <li>Summer Art Fair &mdash; Jul 22</li>
+          </ul>
+        </section>
+
+        <section class="content-section" id="section-explore">
+          <h2 class="content-section__title">Explore<br>the Art World</h2>
+          <p class="content-section__text">
+            Discover emerging artists, curated collections
+            and exclusive exhibitions from around the globe.
+          </p>
+        </section>
+
+        <section class="content-section" id="section-contact">
+          <p class="content-section__intro">
+            Do you have any questions, suggestions or feedback?<br>
+            We&rsquo;d love to hear from you!
+          </p>
+          <form class="contact-form" novalidate>
+            <input class="contact-form__field" type="text" placeholder="Name" />
+            <input class="contact-form__field" type="email" placeholder="name@email.com" />
+            <textarea class="contact-form__field contact-form__field--textarea"
+                      placeholder="Your message"></textarea>
+            <button class="contact-form__submit" type="submit">Send message &#8599;</button>
+          </form>
+        </section>
+
+      </div>
+
+    </nav>
+
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
